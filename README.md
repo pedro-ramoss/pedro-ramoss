@@ -5,7 +5,7 @@
 <img width="100%" alt="Pedro Henrique — Data Engineering" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,55:164E7A,100:0891B2&amp;height=250&amp;section=header&amp;text=PEDRO%20HENRIQUE&amp;fontSize=48&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=37&amp;desc=DATA%20ENGINEERING%20%7C%20PYTHON%20%7C%20SQL&amp;descAlignY=58&amp;descSize=19&amp;descColor=CDECF5" />
 
 <a href="https://github.com/pedro-ramoss">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3300&amp;pause=1100&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+reliable+data+pipelines;From+raw+APIs+to+analytics-ready+data;Learning+by+building+real+projects" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3300&amp;pause=1100&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Ol%C3%A1%2C+eu+sou+o+Pedro!;Engenharia+de+Dados+com+Python+e+SQL" alt="Apresentação animada" />
 </a>
 
 
