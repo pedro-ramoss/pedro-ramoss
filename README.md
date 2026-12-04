@@ -1,100 +1,24 @@
-<!-- GitHub Profile README · Pedro Henrique | github.com/pedro-ramoss -->
-
 <div align="center">
 
-<img width="100%" alt="Pedro Henrique — Data Engineering" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,55:164E7A,100:0891B2&amp;height=250&amp;section=header&amp;text=PEDRO%20HENRIQUE&amp;fontSize=48&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=37&amp;desc=DATA%20ENGINEERING%20%7C%20PYTHON%20%7C%20SQL&amp;descAlignY=58&amp;descSize=19&amp;descColor=CDECF5" />
+<img width="100%" alt="Pedro Henrique — Engenharia de Dados" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,55:164E7A,100:0891B2&amp;height=250&amp;section=header&amp;text=PEDRO%20HENRIQUE&amp;fontSize=48&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=37&amp;desc=DATA%20ENGINEERING%20%7C%20PYTHON%20%7C%20SQL&amp;descAlignY=58&amp;descSize=19&amp;descColor=CDECF5" />
 
 <a href="https://github.com/pedro-ramoss">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3300&amp;pause=1100&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Ol%C3%A1%2C+eu+sou+o+Pedro!;Engenharia+de+Dados+com+Python+e+SQL" alt="Apresentação animada" />
 </a>
 
-
-<a href="https://github.com/pedro-ramoss?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_projects-0B1220?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories" /></a>
-<img src="https://img.shields.io/badge/Open_to_Data_Engineering_roles-0891B2?style=for-the-badge&amp;logoColor=white" alt="Open to Data Engineering roles" />
-
-
-
-<a href="#-about-me">About</a>  • 
-<a href="#-featured-projects">Projects</a>  • 
-<a href="#-tech-stack">Tech Stack</a>  • 
-<a href="#-github-activity">Activity</a>  • 
-<a href="#-connect">Connect</a>
 </div>
 
-👨‍💻 About Me
-I'm Pedro Henrique, a Computer Science student focused on Data Engineering. I build hands-on projects that turn data from APIs into structured, tested and analytics-ready datasets.
+### Sobre mim
 
-My main interests are Python, SQL, data modeling, ETL/ELT, data quality, orchestration and infrastructure. I care about understanding not just how a pipeline works, but why each component belongs in the architecture.
-- 🎓 Background: Computer Science student · Degree in Systems Analysis and Development
-- 🧱 What I build: End-to-end data pipelines, data warehouses and automated data workflows
-- 🔭 Current focus: Streaming data with Twitch API, Docker and Apache Kafka
-- 🎯 Goal: Start my career in Data Engineering and keep growing through real projects
-🚀 Featured Projects
-🎬 Movie Data Warehouse
+Estudante de Ciência da Computação, formado em Análise e Desenvolvimento de Sistemas. Estou começando na área de Engenharia de Dados e aprendo criando projetos.
 
+### Projetos
 
-An end-to-end batch data pipeline using movie data from the TMDB API. Raw JSON responses are preserved, loaded into PostgreSQL, transformed with dbt and orchestrated with Apache Airflow.
+- **Movie Data Warehouse**: pipeline com dados de filmes da API do TMDB, usando PostgreSQL, dbt e Airflow.
+- **Twitch Streaming Pipeline**: coleta de dados da API da Twitch, com testes. Estou estudando Kafka para a próxima etapa.
 
-Architecture:
-TMDB API → Python → Bronze (JSON) → PostgreSQL → dbt (Silver / Gold)
-                                                ↑
-                                      Apache Airflow orchestration
-Highlights: API ingestion · Bronze/Silver/Gold architecture · dimensional modeling · data quality tests · execution metadata · idempotent loads · Docker
+### Tecnologias
 
-Stack: Python SQL PostgreSQL dbt Apache Airflow Docker pytest
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white" alt="dbt" /> <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white" alt="Airflow" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
 
-→ Explore the project and its architecture
-
-🎮 Twitch Streaming Data Pipeline
-
-
-A streaming-focused project starting with Twitch Helix API ingestion and automated Python tests. The next development phase is connecting data ingestion to Apache Kafka for event-based processing.
-
-Currently implemented: Twitch API client · JSON storage · pytest tests · Docker Compose configuration
-
-Next steps: Kafka producers/consumers · streaming pipeline design · downstream processing
-
-Stack: Python REST API pytest Docker · learning: Kafka
-
-→ Follow the project development
-🛠️ Tech Stack
-<div align="center">
-
-Languages & Data
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="SQL" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
-
-
-Data Engineering & Orchestration
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&amp;logo=dbt&amp;logoColor=white" alt="dbt" />
-<img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&amp;logo=apacheairflow&amp;logoColor=white" alt="Apache Airflow" />
-<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="REST APIs" />
-
-
-Development, Testing & Infrastructure
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="pytest" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&amp;logo=ubuntu&amp;logoColor=white" alt="Ubuntu" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code" />
-
-
-
-
-Currently learning & exploring
-<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&amp;logo=apachekafka&amp;logoColor=white" alt="Apache Kafka (learning)" />
-<img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&amp;logo=apachespark&amp;logoColor=white" alt="Apache Spark (learning)" />
-
-</div>
-
-
-
-Turning raw data into reliable and meaningful systems.
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,55:164E7A,100:0891B2&amp;height=110&amp;section=footer" alt="Footer decoration" />
-
-</div>
-
-<!-- LinkedIn link intentionally omitted because your actual profile URL was not supplied. -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,55:164E7A,100:0891B2&amp;height=110&amp;section=footer" alt="" />
