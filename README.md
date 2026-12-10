@@ -14,11 +14,11 @@ Formado em Análise e Desenvolvimento de Sistemas (ADS) pela Faculdade Impacta e
 
 ### Projetos em destaque
 
-**[NASA Space Weather Data Lake](https://github.com/pedro-ramoss/nasa-space-weather-data-lake)** · *em desenvolvimento*
+**[NASA Space Weather Data Lake](https://github.com/pedro-ramoss/nasa-space-weather-data-lake)**
 
-Coleta eventos de clima espacial da API DONKI da NASA (erupções solares e ejeções de massa coronal) para um Data Lake na AWS, em camadas Bronze, Silver e Gold. Já tem cliente Python com timeout e retry com backoff para erros 429/5xx, testes com pytest e conta AWS configurada com IAM, MFA e alerta de custos. Próximas etapas: S3, PySpark, Glue Catalog e Athena.
+Coleta eventos de clima espacial da API DONKI da NASA (erupções solares, ejeções de massa coronal e tempestades geomagnéticas) e monta um Data Lake na AWS com camadas Bronze, Silver e Gold. Uma Lambda agendada pelo EventBridge busca os dados novos todo dia e grava no S3, com checkpoint por fonte para retomar de onde parou sem duplicar. O PySpark gera as camadas em Parquet e o Athena consulta tudo pelo Glue Catalog. As permissões são separadas no IAM, com a role da Lambda restrita ao próprio bucket, e os testes rodam com pytest no GitHub Actions.
 
-`Python` `requests` `pytest` `AWS IAM` `AWS CLI` `S3` `PySpark` `Glue` `Athena`
+`Python` `PySpark` `pytest` `AWS S3` `AWS Lambda` `EventBridge` `Glue` `Athena` `IAM` `GitHub Actions`
 
 **[E-commerce Analytics Pipeline](https://github.com/pedro-ramoss/ecommerce-analytics-pipeline)**
 
