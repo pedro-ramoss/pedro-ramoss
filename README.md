@@ -1,24 +1,41 @@
 <div align="center">
 
-<img width="100%" alt="Pedro Henrique — Engenharia de Dados" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,55:164E7A,100:0891B2&amp;height=250&amp;section=header&amp;text=PEDRO%20HENRIQUE&amp;fontSize=48&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=37&amp;desc=DATA%20ENGINEERING%20%7C%20PYTHON%20%7C%20SQL&amp;descAlignY=58&amp;descSize=19&amp;descColor=CDECF5" />
+<img width="100%" alt="Pedro Henrique — Engenharia de Dados" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,55:164E7A,100:0891B2&height=250&section=header&text=PEDRO%20HENRIQUE&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=37&desc=DATA%20ENGINEERING%20%7C%20PYTHON%20%7C%20SQL&descAlignY=58&descSize=19&descColor=CDECF5" />
 
 <a href="https://github.com/pedro-ramoss">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=3300&amp;pause=1100&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Ol%C3%A1%2C+eu+sou+o+Pedro!;Engenharia+de+Dados+com+Python+e+SQL" alt="Apresentação animada" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3300&pause=1100&color=22D3EE&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+eu+sou+o+Pedro!;Engenharia+de+Dados+com+Python+e+SQL;Pipelines+batch+e+streaming+%7C+AWS" alt="Apresentação animada" />
 </a>
 
 </div>
 
 ### Sobre mim
 
-Formado em Análise e Desenvolvimento de Sistemas (ADS) pela Faculdade Impacta. Estou começando na área de Engenharia de Dados e aprendo criando projetos.
+Formado em Análise e Desenvolvimento de Sistemas (ADS) pela Faculdade Impacta e em transição para Engenharia de Dados. Desde 2023 trabalho conferindo, validando e corrigindo dados fiscais e financeiros. Nos meus projetos, construo pipelines batch e streaming com Python, SQL, dbt, Airflow, Kafka, PySpark e AWS, sempre com testes automatizados.
 
-### Projetos
+### Projetos em destaque
 
-- **Movie Data Warehouse**: pipeline com dados de filmes da API do TMDB, usando PostgreSQL, dbt e Airflow.
-- **Twitch Streaming Pipeline**: coleta de dados da API da Twitch, com testes. Estou estudando Kafka para a próxima etapa.
+**[NASA Space Weather Data Lake](https://github.com/pedro-ramoss/nasa-space-weather-data-lake)** · *em desenvolvimento*
+
+Coleta eventos de clima espacial da API DONKI da NASA (erupções solares e ejeções de massa coronal) para um Data Lake na AWS, em camadas Bronze, Silver e Gold. Já tem cliente Python com timeout e retry com backoff para erros 429/5xx, testes com pytest e conta AWS configurada com IAM, MFA e alerta de custos. Próximas etapas: S3, PySpark, Glue Catalog e Athena.
+
+`Python` `requests` `pytest` `AWS IAM` `AWS CLI` `S3` `PySpark` `Glue` `Athena`
+
+**[E-commerce Analytics Pipeline](https://github.com/pedro-ramoss/ecommerce-analytics-pipeline)**
+
+Usa os dados públicos da Olist para responder perguntas de negócio num painel do Metabase: faturamento, ticket médio, vendas por região, produtos mais vendidos e entregas em atraso. A ingestão detecta mudanças nos arquivos por assinatura SHA-256 e recarrega só o que mudou; o dbt monta as camadas Bronze, Silver e Gold no PostgreSQL sem duplicar vendas entre itens e pagamentos. Orquestrado com Airflow e validado no GitHub Actions com dados sintéticos.
+
+`Python` `PostgreSQL` `dbt` `Airflow` `Docker Compose` `Metabase` `GitHub Actions`
+
+### Outros projetos
+
+- **[Twitch Streaming Pipeline](https://github.com/pedro-ramoss/twitch-streaming)**: Twitch API → Kafka → PySpark Structured Streaming → PostgreSQL, com quarentena de registros inválidos, controle de duplicados, testes no GitHub Actions e monitoramento com Prometheus e Grafana.
 
 ### Tecnologias
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white" alt="dbt" /> <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white" alt="Airflow" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white" alt="dbt" /> <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white" alt="Airflow" /> <img src="https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" alt="Kafka" /> <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white" alt="PySpark" /> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white" alt="AWS" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Metabase-509EE3?style=flat&logo=metabase&logoColor=white" alt="Metabase" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,55:164E7A,100:0891B2&amp;height=110&amp;section=footer" alt="" />
+### Contato
+
+<a href="https://www.linkedin.com/in/pedro-h-fonseca"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,55:164E7A,100:0891B2&height=110&section=footer" alt="" />
