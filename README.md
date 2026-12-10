@@ -10,7 +10,7 @@
 
 ### Sobre mim
 
-Estudante de Ciência da Computação, formado em Análise e Desenvolvimento de Sistemas. Estou começando na área de Engenharia de Dados e aprendo criando projetos.
+Formado em Análise e Desenvolvimento de Sistemas (ADS) pela Faculdade Impacta. Estou começando na área de Engenharia de Dados e aprendo criando projetos.
 
 ### Projetos
 
